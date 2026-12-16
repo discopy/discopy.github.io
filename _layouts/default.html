@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% assign manrope = '/assets/fonts/manrope.css' | relative_url %}
+    <link rel="stylesheet" href="{{ manrope }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ manrope }}"></noscript>
     <link rel="stylesheet" type="text/css" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
     <link rel="icon" type="image/jpeg" href="{{ '/assets/images/logo.jpg' | relative_url }}">
     <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: light)" href="{{ '/assets/images/discopy-logo-black.svg' | relative_url }}">

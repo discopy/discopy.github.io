@@ -2,7 +2,6 @@
 ---
 
 @import "{{ site.theme }}";
-@import "manrope";
 
 :root {
     color-scheme: light dark;
@@ -53,6 +52,7 @@ header h2, footer {
 
 header h2 {
     font-size: 1.125rem;
+    font-weight: 400;
     line-height: 1.4;
     margin-top: 12px;
 }
