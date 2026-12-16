@@ -1,7 +1,7 @@
 title: DisCoPy
 description: The Python toolkit for computing with string diagrams
 url: https://discopy.org
-favicon: assets/images/logo.jpg
+favicon: assets/images/ribbon.svg
 
 safe: true
 highlighter: rouge

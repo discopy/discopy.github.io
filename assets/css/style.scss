@@ -3,26 +3,66 @@
 
 @import "{{ site.theme }}";
 
-#container, body, h2, footer, p {
+:root {
+    color-scheme: light dark;
+    --paper: #fff;
+    --ink: #252525;
+    --secondary: #555;
+    --link: #a94700;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: #191919;
+        --ink: #f5f5f5;
+        --secondary: #ccc;
+        --link: #ff8c00;
+    }
+}
+
+#container, footer {
     background: none;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
     text-shadow: none;
-    font-size: 100%;
-    font-weight: 300;
+    font: 1rem/1.6 system-ui, sans-serif;
+    overflow-wrap: anywhere;
 }
 
-h2 {
-    font-size: large;
-    font-weight: normal;
+.inner {
+    max-width: calc(100% - 40px);
 }
 
-h1, header h1, a, footer a, p a {
-    font-family: sans-serif;
-    font-weight: 500;
-    color: darkorange;
+header h1 img {
+    display: block;
+    height: auto;
+    margin-left: -5px;
+}
+
+header h2, footer {
+    color: var(--secondary);
+}
+
+header h2 {
+    font: 400 1.125rem/1.4 system-ui, sans-serif;
+    margin-top: 12px;
+}
+
+#main_content h2, strong, em {
+    color: inherit;
+}
+
+a, a:hover, footer a, footer a:hover {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
 }
 
 hr {
-    background-color: darkorange;
+    background: darkorange;
     height: 1px;
     padding-bottom: 0;
     margin-bottom: 21px;
@@ -30,14 +70,10 @@ hr {
 }
 
 ul, ol {
-    margin-left: 42px;
+    margin-left: 1.5em;
 }
 
 footer {
     margin-top: 0;
-}
-
-#main_content a:hover, footer a:hover {
-    color: darkorange;
-    text-decoration: underline;
+    font-size: 0.9375rem;
 }
