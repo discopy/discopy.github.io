@@ -2,6 +2,7 @@
 ---
 
 @import "{{ site.theme }}";
+@import "manrope";
 
 :root {
     color-scheme: light dark;
@@ -28,12 +29,16 @@ body {
     background: var(--paper);
     color: var(--ink);
     text-shadow: none;
-    font: 1rem/1.6 system-ui, sans-serif;
+    font: 1rem/1.6 Manrope, system-ui, sans-serif;
     overflow-wrap: anywhere;
 }
 
 .inner {
     max-width: calc(100% - 40px);
+}
+
+header h1 {
+    font-family: inherit;
 }
 
 header h1 img {
@@ -47,7 +52,8 @@ header h2, footer {
 }
 
 header h2 {
-    font: 400 1.125rem/1.4 system-ui, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.4;
     margin-top: 12px;
 }
 
